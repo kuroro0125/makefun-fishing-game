@@ -1,0 +1,93 @@
+/* Screens: title overlay, catch card, day-end summary, toasts, feed, buttons. */
+#overlay{position:absolute;inset:0;z-index:8;display:flex;align-items:center;justify-content:center;pointer-events:none}
+#overlay .sheet{pointer-events:auto;text-align:center;max-width:640px;padding:26px 40px}
+.title-name{font-size:64px;letter-spacing:6px;color:var(--parchment);font-weight:bold;
+  text-shadow:0 3px 0 #0d3b42,0 8px 30px rgba(0,0,0,.65)}
+.title-sub{font-size:19px;color:var(--brass2);letter-spacing:3px;text-shadow:0 2px 8px #000;margin:6px 0 4px}
+.title-blurb{color:var(--parchment);font-size:16.5px;line-height:1.5;text-shadow:0 1px 3px #000,0 0 20px rgba(0,0,0,.65);margin:10px auto 20px;max-width:520px}
+.menu{display:flex;flex-direction:column;gap:10px;align-items:center}
+.menu button,.big-btn{min-width:280px;background:linear-gradient(180deg,rgba(20,82,92,.94),rgba(13,59,66,.94));
+  color:var(--parchment);border:1.5px solid var(--brass);border-radius:12px;padding:12px 26px;
+  font-size:19px;letter-spacing:1px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.menu button:hover,.big-btn:hover{background:linear-gradient(180deg,var(--brass2),var(--brass));color:#3d2c05}
+.menu button.primary{font-size:22px;font-weight:bold}
+.title-foot{margin-top:18px;color:rgba(246,236,215,.85);font-size:13.5px;text-shadow:0 1px 5px #000;line-height:1.6}
+.catch-card{pointer-events:auto;background:var(--panel);border:3px solid var(--brass);border-radius:18px;
+  box-shadow:var(--shadow);padding:22px 38px;text-align:center;min-width:400px}
+.catch-card .new-tag{display:inline-block;background:var(--danger);color:#fff;font-weight:bold;
+  letter-spacing:2px;border-radius:999px;padding:2px 14px;font-size:13px;margin-bottom:6px}
+.catch-card .glyph{font-size:72px;line-height:1.1}
+.catch-card h2{font-size:34px;color:var(--teal);letter-spacing:1px}
+.catch-card .desc{font-style:italic;color:#5c6a63;font-size:15px;max-width:420px;margin:6px auto}
+.catch-nums{display:flex;gap:22px;justify-content:center;margin:14px 0;font-size:16px}
+.catch-nums b{display:block;font-size:26px;color:#9a6d14}
+.catch-nums span{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#7d8b8a}
+.catch-btns{display:flex;gap:12px;justify-content:center}
+.catch-btns button{border-radius:10px;padding:11px 24px;font-size:17px;font-weight:bold;border:1.5px solid #9a6d14}
+.btn-sell{background:linear-gradient(180deg,var(--brass2),var(--brass));color:#3d2c05}
+.btn-keep{background:var(--teal2);color:var(--parchment);border-color:var(--teal)}
+.summary{pointer-events:auto;background:var(--panel);border:3px solid var(--brass);border-radius:18px;
+  box-shadow:var(--shadow);padding:26px 44px;text-align:center;min-width:460px}
+.summary h2{font-size:32px;color:var(--teal);letter-spacing:2px;margin-bottom:12px}
+.summary table{margin:0 auto 16px;border-collapse:collapse;font-size:17px;min-width:360px}
+.summary td{padding:5px 14px;text-align:left;border-bottom:1px dotted #c9b47e}
+.summary td:last-child{text-align:right;font-weight:bold;color:#9a6d14}
+.howto{pointer-events:auto;background:var(--panel);border:2px solid var(--brass);border-radius:16px;
+  box-shadow:var(--shadow);padding:24px 36px;max-width:560px;text-align:left;line-height:1.65;font-size:16px}
+.howto h2{color:var(--teal);letter-spacing:2px;margin-bottom:10px;text-align:center}
+.howto kbd{background:#fffdf4;border:1px solid #b49a63;border-radius:5px;padding:0 7px;font-weight:bold}
+#toasts{position:absolute;top:112px;left:50%;transform:translateX(-50%);z-index:11;text-align:center;pointer-events:none}
+.toast{display:block;background:rgba(7,38,46,.88);color:var(--parchment);border:1px solid var(--brass);
+  border-radius:999px;padding:7px 22px;margin-bottom:7px;font-size:16.5px;animation:toast-in .25s ease-out}
+.toast.good{border-color:var(--good);color:#c9f2d2}.toast.bad{border-color:var(--danger);color:#ffd2c7}
+.toast.gold{border-color:var(--brass2);color:var(--brass2);font-weight:bold}
+@keyframes toast-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1}}
+#feed{position:absolute;left:14px;bottom:16px;width:300px;z-index:5;color:var(--parchment);
+  font-size:13.5px;text-shadow:0 1px 4px #000;pointer-events:none}
+#feed div{opacity:.92;margin-top:3px;background:rgba(7,38,46,.45);border-radius:6px;padding:2px 9px;width:fit-content;max-width:100%}
+#actionbar{position:absolute;right:16px;bottom:16px;z-index:7;display:flex;gap:9px;align-items:flex-end}
+#actionbar button{background:rgba(13,59,66,.88);color:var(--parchment);border:1.5px solid rgba(217,164,65,.7);
+  border-radius:12px;padding:10px 15px;font-size:15px}
+#actionbar button:hover{background:var(--teal2)}
+#actionbar .act-main{background:linear-gradient(180deg,var(--brass2),var(--brass));color:#3d2c05;
+  font-weight:bold;font-size:19px;padding:16px 26px;border-radius:16px;border-color:#9a6d14;user-select:none;-webkit-user-select:none;touch-action:none}
+#selftest{position:absolute;inset:4% 8%;z-index:20;background:var(--panel);border:2px solid var(--brass);
+  border-radius:14px;padding:22px 30px;overflow-y:auto;font-family:monospace;font-size:15px;line-height:1.7}
+/* Catch card pop-in + perfect-toll banner. */
+.catch-card{animation:catch-pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes catch-pop{from{transform:scale(.72) translateY(26px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+.catch-card .catch-art{display:block;margin:2px auto 0;max-width:100%;height:auto}
+.toll-banner{display:inline-block;background:linear-gradient(180deg,#ffe9a8,var(--brass2));
+  color:#5a3c05;font-weight:bold;letter-spacing:1.5px;border:1.5px solid #9a6d14;
+  border-radius:999px;padding:3px 16px;font-size:15px;margin:4px 0 2px;
+  box-shadow:0 0 16px rgba(242,201,107,.8);animation:toll-pulse .35s infinite alternate}
+@media (max-width:760px){
+  #actionbar{right:8px;bottom:8px;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:96vw}
+  #actionbar button{font-size:12.5px;padding:8px 10px}
+  #actionbar .act-main{font-size:15px;padding:13px 18px}
+  #toasts{top:86px;width:94vw}
+  .toast{font-size:14px;padding:6px 14px}
+  .howto{font-size:14px;padding:16px 18px;max-height:92%;overflow-y:auto}
+}
+@media (max-aspect-ratio:1/1){
+  #actionbar{right:6px;bottom:6px;gap:5px}
+  #actionbar button{font-size:11px;padding:6px 8px}
+  #actionbar .act-main{font-size:13px;padding:10px 14px}
+  .title-name{font-size:34px}
+  .title-blurb{display:none}
+  .menu button,.big-btn{min-width:min(240px,80vw);font-size:14px;padding:8px 14px}
+  .title-foot{display:none}
+}
+@media (max-aspect-ratio:1/1){
+  #overlay .sheet{padding:4px 10px}
+  .title-name{font-size:26px;letter-spacing:2px}
+  .title-sub{font-size:12px;margin:2px 0}
+  .menu{gap:5px}
+  .menu button,.big-btn{font-size:13px;padding:6px 12px}
+  .menu button.primary{font-size:15px}
+  .catch-card{padding:10px 14px}
+  .catch-card h2{font-size:22px}
+  .catch-card .desc{display:none}
+  .catch-art{width:170px}
+  .catch-nums b{font-size:17px}
+}
