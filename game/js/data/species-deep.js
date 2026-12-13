@@ -1,0 +1,9 @@
+// Deep-water species below the blackwater bell buoy.
+export const DEEP_SPECIES = [
+  { id:'lanternfish', name:'Lanternfish', rarity:'common', habitat:'deep', shape:'fish', minKg:0.2, maxKg:1.0, value:48, stamina:26, pull:0.26, temper:'calm', hue:55, glyph:'🏮', desc:'Rows of tiny lights along its belly, like the harbor seen from far below.', baitTags:['glow','shrimp'], time:'night' },
+  { id:'abyss-cod', name:'Abyss Cod', rarity:'uncommon', habitat:'deep', shape:'fish', minKg:1.5, maxKg:6.0, value:105, stamina:58, pull:0.50, temper:'diver', hue:230, glyph:'🐟', desc:'Pale and heavy, it sounds straight down and makes you win every meter back.', baitTags:['squid','chum'], time:'any' },
+  { id:'glass-squid', name:'Glass Squid', rarity:'rare', habitat:'deep', shape:'squid', minKg:0.8, maxKg:3.6, value:170, stamina:50, pull:0.58, temper:'dasher', hue:175, glyph:'🦑', desc:'Nearly transparent, ink full of sparks; it jets backward in bright pulses.', baitTags:['glow','shiny'], time:'night' },
+  { id:'tolling-hake', name:'Tolling Hake', rarity:'rare', habitat:'deep', shape:'long', minKg:2.0, maxKg:8.5, value:185, stamina:70, pull:0.64, temper:'stubborn', hue:215, glyph:'🐟', desc:'Named for the slow, bell-like pull it makes on the line, again and again.', baitTags:['squid','crab'], time:'dusk' },
+  { id:'midnight-opah', name:'Midnight Opah', rarity:'epic', habitat:'deep', shape:'round', minKg:5.0, maxKg:18.0, value:340, stamina:86, pull:0.82, temper:'jumper', hue:340, glyph:'🌙', desc:'A round silver moon of a fish that rises only on the darkest water.', baitTags:['glow','squid'], time:'night' },
+  { id:'old-tollkeeper', name:'Old Tollkeeper', rarity:'legendary', habitat:'deep', shape:'fish', minKg:12.0, maxKg:45.0, value:780, stamina:100, pull:0.94, temper:'stubborn', hue:250, glyph:'🔔', desc:'The first keeper is said to still ring the deep bell; something down there answers in his place.', baitTags:['glow','chum'], time:'night' },
+];
