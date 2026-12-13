@@ -1,0 +1,9 @@
+// River species where the millrace meets the harbor tide.
+export const RIVER_SPECIES = [
+  { id:'millrace-dace', name:'Millrace Dace', rarity:'common', habitat:'river', shape:'fish', minKg:0.1, maxKg:0.7, value:20, stamina:20, pull:0.20, temper:'dasher', hue:95, glyph:'🐟', desc:'Quick silver in the fast water below the old mill wheel.', baitTags:['worm','bread'], time:'day' },
+  { id:'reed-perch', name:'Reed Perch', rarity:'common', habitat:'river', shape:'fish', minKg:0.3, maxKg:1.8, value:28, stamina:32, pull:0.32, temper:'stubborn', hue:80, glyph:'🐠', desc:'Green-barred and territorial, it guards one reed bed all season.', baitTags:['worm','shiny'], time:'any' },
+  { id:'copper-trout', name:'Copper Trout', rarity:'uncommon', habitat:'river', shape:'fish', minKg:0.6, maxKg:3.0, value:68, stamina:48, pull:0.52, temper:'jumper', hue:24, glyph:'🐟', desc:'Leaps clear of the current, copper flanks flashing, twice before it tires.', baitTags:['shiny','worm'], time:'dawn' },
+  { id:'willow-eel', name:'Willow Eel', rarity:'uncommon', habitat:'river', shape:'eel', minKg:0.5, maxKg:2.8, value:60, stamina:52, pull:0.44, temper:'diver', hue:130, glyph:'🐍', desc:'A green ribbon under the willow roots; it wraps the line if you let it.', baitTags:['worm','chum'], time:'night' },
+  { id:'ferrymans-pike', name:"Ferryman's Pike", rarity:'rare', habitat:'river', shape:'long', minKg:1.8, maxKg:7.5, value:110, stamina:66, pull:0.66, temper:'dasher', hue:160, glyph:'🐟', desc:'Old ferrymen swear it follows the boat, waiting for a dropped lunch — or a finger.', baitTags:['shiny','squid'], time:'dusk' },
+  { id:'golden-sturgeon', name:'Golden Sturgeon', rarity:'epic', habitat:'river', shape:'long', minKg:6.0, maxKg:24.0, value:210, stamina:88, pull:0.78, temper:'stubborn', hue:48, glyph:'🐟', desc:'An armored elder of the river, older than the harbor bell itself.', baitTags:['crab','chum'], time:'night' },
+];
