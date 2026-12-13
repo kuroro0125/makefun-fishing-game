@@ -1,0 +1,9 @@
+// Pier species of Tidebell Harbor: the everyday fish around the bell buoys.
+export const PIER_SPECIES = [
+  { id:'bell-sardine', name:'Bell Sardine', rarity:'common', habitat:'pier', shape:'fish', minKg:0.1, maxKg:0.6, value:18, stamina:18, pull:0.18, temper:'calm', hue:205, glyph:'🐟', desc:'Silver schools that ring the harbor bell with their ripples at dawn.', baitTags:['bread','chum'], time:'dawn' },
+  { id:'harbor-mullet', name:'Harbor Mullet', rarity:'common', habitat:'pier', shape:'fish', minKg:0.4, maxKg:2.2, value:22, stamina:30, pull:0.30, temper:'dasher', hue:150, glyph:'🐟', desc:'A blunt-nosed grazer that bolts sideways the moment it feels the hook.', baitTags:['bread','weed'], time:'day' },
+  { id:'dockside-goby', name:'Dockside Goby', rarity:'common', habitat:'pier', shape:'round', minKg:0.1, maxKg:0.5, value:16, stamina:14, pull:0.14, temper:'stubborn', hue:35, glyph:'🐠', desc:'Lives in a crack between pier stones and refuses to leave it quietly.', baitTags:['worm','shrimp'], time:'any' },
+  { id:'brass-bream', name:'Brass Bream', rarity:'uncommon', habitat:'pier', shape:'round', minKg:0.8, maxKg:3.4, value:46, stamina:44, pull:0.42, temper:'diver', hue:42, glyph:'🐠', desc:'Scales the color of a polished bell; it dives for the pilings when hooked.', baitTags:['shrimp','crab'], time:'day' },
+  { id:'lantern-mackerel', name:'Lantern Mackerel', rarity:'uncommon', habitat:'pier', shape:'long', minKg:0.5, maxKg:2.6, value:52, stamina:40, pull:0.48, temper:'dasher', hue:190, glyph:'🐟', desc:'Striped like light through harbor slats, fastest thing off the pier.', baitTags:['shiny','shrimp'], time:'dusk' },
+  { id:'chapel-ray', name:'Chapel Ray', rarity:'rare', habitat:'pier', shape:'ray', minKg:2.5, maxKg:11.0, value:95, stamina:72, pull:0.62, temper:'stubborn', hue:265, glyph:'🪽', desc:'A broad, patient ray that glides under the moored boats like a shadow with wings.', baitTags:['crab','squid'], time:'night' },
+];
